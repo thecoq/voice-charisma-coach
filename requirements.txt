@@ -1,0 +1,14 @@
+# VoiceCharisma Coach - Dependencies
+# Core dependencies (optional for MVP)
+librosa>=0.10.0  # Audio analysis
+numpy>=1.24.0    # Numerical operations
+
+# Optional: ML models for production
+# whisper-openai>=20230314  # Speech transcription
+
+# Development
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Utilities
+python-dateutil>=2.8.0
