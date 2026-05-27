@@ -1,0 +1,122 @@
+{
+  "color": {
+    "background": {
+      "default": "#F7F9FC",
+      "surface": "#FFFFFF",
+      "surfaceAlt": "#F1F3F9"
+    },
+    "primary": {
+      "default": "#5B7CFA",
+      "soft": "#E1E6FF",
+      "dark": "#3B55C4"
+    },
+    "secondary": {
+      "default": "#4BB6A8",
+      "soft": "#DDF5EC",
+      "dark": "#308678"
+    },
+    "accent": {
+      "default": "#F2B36D",
+      "soft": "#FFF3DA",
+      "dark": "#D98F3F"
+    },
+    "text": {
+      "primary": "#1F2937",
+      "secondary": "#6B7280",
+      "muted": "#9CA3AF",
+      "onPrimary": "#FFFFFF",
+      "onSurface": "#111827"
+    },
+    "feedback": {
+      "successBg": "#DDF5EC",
+      "success": "#237B5B",
+      "warningBg": "#FFF3DA",
+      "warning": "#B76B00",
+      "errorBg": "#FFE2E2",
+      "error": "#B91C1C"
+    },
+    "border": {
+      "subtle": "#E5EAF2",
+      "strong": "#CBD2E1"
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "base": "Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+    },
+    "scale": {
+      "h1": { "fontSize": 32, "lineHeight": 40, "fontWeight": 600, "letterSpacing": -0.5 },
+      "h2": { "fontSize": 24, "lineHeight": 32, "fontWeight": 600, "letterSpacing": -0.2 },
+      "h3": { "fontSize": 20, "lineHeight": 28, "fontWeight": 600 },
+      "subtitle": { "fontSize": 18, "lineHeight": 26, "fontWeight": 500 },
+      "body": { "fontSize": 16, "lineHeight": 24, "fontWeight": 400 },
+      "bodySmall": { "fontSize": 14, "lineHeight": 20, "fontWeight": 400 },
+      "caption": { "fontSize": 12, "lineHeight": 16, "fontWeight": 400 }
+    }
+  },
+  "radius": {
+    "xs": 8,
+    "sm": 12,
+    "md": 16,
+    "lg": 24,
+    "pill": 999
+  },
+  "spacing": {
+    "xs": 4,
+    "sm": 8,
+    "md": 12,
+    "lg": 16,
+    "xl": 24,
+    "xxl": 32
+  },
+  "shadow": {
+    "soft": "0 8px 24px rgba(15, 23, 42, 0.06)",
+    "elevated": "0 16px 40px rgba(15, 23, 42, 0.08)"
+  },
+  "opacity": {
+    "disabled": 0.4,
+    "overlay": 0.3
+  },
+  "motion": {
+    "duration": {
+      "fast": 120,
+      "normal": 220,
+      "slow": 320
+    },
+    "easing": {
+      "standard": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+      "soft": "cubic-bezier(0.25, 0.8, 0.25, 1)"
+    }
+  },
+  "accessibility": {
+    "contrast": {
+      "bodyTextMinRatio": 4.5,
+      "largeTextMinRatio": 3.0
+    },
+    "touchTargets": {
+      "minSize": 44
+    },
+    "focus": {
+      "outlineColor": "#111827",
+      "outlineWidth": 2
+    },
+    "doNotUseColorAlone": true
+  },
+  "motionPatterns": {
+    "breathingCycle": {
+      "inhale": { "duration": 4000, "easing": "soft" },
+      "hold": { "duration": 4000, "easing": "standard" },
+      "exhale": { "duration": 6000, "easing": "soft" }
+    },
+    "tapFeedback": {
+      "scale": 0.97,
+      "duration": 120,
+      "easing": "standard"
+    },
+    "screenTransition": {
+      "duration": 260,
+      "easing": "soft",
+      "type": "fade-slide"
+    }
+  }
+}
