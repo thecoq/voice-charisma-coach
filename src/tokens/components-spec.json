@@ -1,0 +1,120 @@
+{
+  "BottomNav": {
+    "description": "Barre de navigation inférieure avec 3–4 onglets.",
+    "tokens": {
+      "height": 64,
+      "backgroundColor": "{color.background.surface}",
+      "iconColorDefault": "{color.text.muted}",
+      "iconColorActive": "{color.primary.default}",
+      "labelColorDefault": "{color.text.secondary}",
+      "labelColorActive": "{color.primary.default}"
+    },
+    "items": [
+      { "id": "coach", "icon": "icon-coach", "label": "Coach" },
+      { "id": "exercises", "icon": "icon-exercise", "label": "Exos" },
+      { "id": "progress", "icon": "icon-progress", "label": "Progression" },
+      { "id": "profile", "icon": "icon-profile", "label": "Profil" }
+    ]
+  },
+  "ActionCard": {
+    "description": "Carte pour lancer une session ou un exercice.",
+    "variants": ["primary", "secondary"],
+    "base": {
+      "padding": "{spacing.lg}",
+      "borderRadius": "{radius.lg}",
+      "backgroundColor": "{color.background.surface}",
+      "shadow": "{shadow.soft}"
+    },
+    "states": {
+      "default": { "borderColor": "transparent" },
+      "pressed": { "shadow": "{shadow.elevated}", "transform": "scale(0.98)" },
+      "disabled": { "opacity": "{opacity.disabled}" }
+    },
+    "slots": {
+      "title": { "typography": "{typography.scale.subtitle}", "color": "{color.text.primary}" },
+      "description": { "typography": "{typography.scale.bodySmall}", "color": "{color.text.secondary}" },
+      "meta": { "typography": "{typography.scale.caption}", "color": "{color.text.muted}" },
+      "ctaIcon": {}
+    }
+  },
+  "BreathingTriangle": {
+    "description": "Visualisation des 3 phases de respiration (inspire, maintien, expire).",
+    "tokens": {
+      "size": 260,
+      "strokeWidth": 3,
+      "colorInhale": "{color.secondary.default}",
+      "colorHold": "{color.accent.default}",
+      "colorExhale": "{color.primary.default}",
+      "backgroundColor": "{color.background.default}"
+    },
+    "states": {
+      "inhale": {
+        "activeSide": "bottom",
+        "animation": { "type": "scale-up", "duration": 4000, "easing": "{motion.easing.soft}" }
+      },
+      "hold": {
+        "activeSide": "right",
+        "animation": { "type": "pulse", "duration": 4000 }
+      },
+      "exhale": {
+        "activeSide": "left",
+        "animation": { "type": "scale-down", "duration": 6000 }
+      }
+    },
+    "accessibility": {
+      "ariaRole": "progressbar",
+      "ariaLabels": { "inhale": "Inspire", "hold": "Garde", "exhale": "Expire" }
+    }
+  },
+  "SpeechRateGauge": {
+    "description": "Jauge de débit de parole avec zone cible.",
+    "tokens": {
+      "height": 60,
+      "backgroundColor": "{color.background.surface}",
+      "borderRadius": "{radius.md}",
+      "targetZoneColor": "{color.secondary.soft}",
+      "tooFastZoneColor": "{color.accent.soft}",
+      "cursorColor": "{color.primary.default}"
+    },
+    "props": {
+      "valueWpm": "number",
+      "targetMin": "number",
+      "targetMax": "number"
+    },
+    "states": {
+      "withinTarget": { "label": "Débit idéal", "labelColor": "{color.secondary.default}" },
+      "slightlyFast": { "label": "Un peu rapide", "labelColor": "{color.accent.default}" },
+      "tooFast": { "label": "Trop rapide", "labelColor": "{color.feedback.warning}" }
+    }
+  },
+  "VoiceWaveform": {
+    "description": "Onde vocale en temps réel.",
+    "tokens": {
+      "height": 120,
+      "backgroundColor": "{color.background.surface}",
+      "waveColor": "{color.primary.soft}",
+      "peakColor": "{color.primary.default}",
+      "borderRadius": "{radius.md}"
+    },
+    "states": {
+      "idle": {},
+      "recording": { "waveAnimation": "continuous", "borderColor": "{color.primary.default}" },
+      "analyzing": { "overlayColor": "rgba(15,23,42,0.08)" }
+    }
+  },
+  "HabitStreak": {
+    "description": "Visualisation des jours de pratique consécutifs.",
+    "tokens": {
+      "dotSize": 16,
+      "dotRadius": 999,
+      "activeColor": "{color.primary.default}",
+      "inactiveColor": "{color.border.subtle}",
+      "todayRingColor": "{color.secondary.default}"
+    },
+    "states": {
+      "activeDay": {},
+      "inactiveDay": {},
+      "today": {}
+    }
+  }
+}
